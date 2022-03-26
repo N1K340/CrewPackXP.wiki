@@ -1,4 +1,3 @@
-# Changelog 
 
 ### dev branch - TBA
   Bug Fixes:
