@@ -1,5 +1,5 @@
 <p align="center"> 
-    <img src="docs/imgs/CrewPack_XP.png"/> <br>
+    <img src="https://github.com/N1K340/CrewPackXP/raw/main/docs/imgs/CrewPack_XP.png"/> <br>
     <br>
     <img src="https://img.shields.io/badge/X--Plane-11.50%2B-blue"/> <img src="https://img.shields.io/badge/FlyWithLUA-2.7%2B-blue" /> <br> 
     <img src="https://img.shields.io/badge/Aircraft-Flight%20Factor%20757-blue" /> <img src="https://img.shields.io/badge/Aircraft-Flight%20Factor%20767-blue" /> <img src="https://img.shields.io/badge/Aircraft-Hot%20Start%20Challenger-blue" />
