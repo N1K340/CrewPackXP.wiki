@@ -1,5 +1,3 @@
-# Flight Factor Boeing 757 / 767
-
 ## Quick Points
 - Full takeoff calls by both crew, based on the FMS speed entries, automatic VNAV engagement if not already armed at the acceleration height in FMS takeoff ref page 2.
 - Automatic selection of transponder to TA/RA when passing 80kts, if not already turned on.
@@ -33,7 +31,7 @@ The aircraft settings window can be accessed via three methods.
 > 13. Volume slider to control base level for the flight attendant making PAs in the cabin.
 
 The PA volume is dependent upon the position of the cockpit door in the 757 / 767. When the door is open, the PA volume will be increased by 50%. The slider in settings represents the volume setting for when the cockpit door is closed.  
-=======
+
 The aircraft settings window can be accessed via three methods.  
 1. Hidden click spot in the title of the Status HUD  
 2. Via the X-Plane menu bar system by navigating:  
